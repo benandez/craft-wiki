@@ -22,8 +22,8 @@ To go back to the system's usual starting folder, click **Clear**.
 
 - **Open** starts in your default folder.
 - **Save As** for a document you haven't saved yet starts in your default folder. This also applies to **Export** and saving as PDF, and to **Browse** in **Compare** and **Combine**.
-- **Save As** for a document that's already saved starts in that document's own folder.
-- Once you pick another folder in a dialog, the dialogs start there for the rest of the session.
+- **Save As** for a document that's already saved always starts in that document's own folder.
+- Otherwise, once you pick another folder in a dialog, the dialogs start there for the rest of the session instead of the default folder.
 
 If the folder is later moved or deleted, the dialogs start in the system's usual folder until you choose a new one.
 
